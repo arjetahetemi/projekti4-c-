@@ -1,2 +1,3 @@
 # projekti4-c-
-Projekti 4 ne lenden veglat bazë softuerike - c++
+Projekti 4 në Lëndën Veglat Bazë Softuerike - C++
+
